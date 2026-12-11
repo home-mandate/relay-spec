@@ -69,7 +69,7 @@ conformance-report.json -R home-mandate/relay-spec`).
 
 ## Checks
 
-Go 1.27.4. Tools are pinned in the `Makefile` and fetched with `go run`.
+Go 1.27.5. Tools are pinned in the `Makefile` and fetched with `go run`.
 
 ```sh
 make hooks      # once: gitleaks on staged changes before every commit
