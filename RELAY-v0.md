@@ -197,9 +197,7 @@ TLS-terminating load balancers cannot. All homes share the `relay_addresses`, so
 served through anycast or a global layer-4 front rather than through DNS answers per region. Idle
 timeouts of load balancers stay above the idle time of streams (Section 4.5). An operator usually
 shares one active key across a fleet or a region, within the eight pins of Section 6.8, and spreads
-its `drain` messages over time. The Go package `tunnel` in
-`github.com/home-mandate/relay` implements this section; it is informative, and where it differs,
-this section applies.
+its `drain` messages over time.
 
 ```mermaid
 sequenceDiagram
@@ -1812,6 +1810,11 @@ the household as the sections say:
 - the loss of a tunnel connection, and the error responses not named in the table.
 
 ## Changelog
+
+### Unreleased
+
+- Section 4: the sentence about a Go package `tunnel` is removed, because no such package exists.
+  Nothing changes for operators or gateways.
 
 ### v0.1.0
 
